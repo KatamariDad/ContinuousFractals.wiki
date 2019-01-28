@@ -10,4 +10,4 @@
 
 # Julia Sets
 ### Iterating real part of complex constant from  (-1.0 + 0.2i) -> (0.67 + 0.2i)
-https://github.com/KatamariDad/ContinuousFractals/blob/master/CoolOutput/juliaSet(-1.0%2B0.2).gif
+![JuliaSets](https://github.com/KatamariDad/ContinuousFractals/blob/master/CoolOutput/juliaSet(-1.0%2B0.2).gif)
