@@ -1,4 +1,3 @@
-# Mandelbulb Cross Sections
 ### Order of 4
 ![Mandelbulb order 4](https://github.com/KatamariDad/ContinuousFractals/blob/master/CoolOutput/mandelbulb_n%3D4.gif)
 ### Order of 5
